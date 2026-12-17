@@ -3,7 +3,7 @@
 
 package:
   name: r-ensurer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2dce76bb869ef5bcde9b4d9f7197c41405d2bbf917a1d5e1afec7b354eb46bbd
 
 build:
-  number: 1007
+  number: 1008
   noarch: generic
   rpaths:
     - lib/R/lib/
